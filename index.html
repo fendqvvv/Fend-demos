@@ -1,1 +1,91 @@
-<meta charset="utf-8"><h1>Демонстрационные сайты</h1><p><a href="01.html">Rays Flowers</a></p><p><a href="02.html">Edelweiss</a></p><p><a href="03.html">Malikas Flowers</a></p><p><a href="04.html">BellaRose</a></p><p><a href="05.html">Aymadi</a></p><p><a href="06.html">La Buket</a></p><p><a href="07.html">Eufloria</a></p><p><a href="08.html">Montin</a></p><p><a href="09.html">Lotus</a></p><p><a href="10.html">Samine Fleur</a></p><p><a href="11.html">Flower Paradise</a></p><p><a href="12.html">Brend Flowers</a></p><p><a href="13.html">Дарим красиво</a></p><p><a href="14.html">YammY</a></p><p><a href="15.html">Blumen Zu</a></p><p><a href="16.html">Sorella</a></p><p><a href="17.html">MacaronMado</a></p><p><a href="18.html">Prianikcake</a></p><p><a href="19.html">Family Bakery</a></p><p><a href="20.html">Баноффи</a></p><p><a href="21.html">Анечка</a></p><p><a href="22.html">Сластёна</a></p>
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FEND — веб-дизайн и разработка сайтов</title>
+<meta name="description" content="Портфолио FEND. Проектирую и разрабатываю сайты для бизнеса. Откройте демо, выберите товар и пройдите путь до заказа.">
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" href="assets/Onest.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/home.css">
+<script src="assets/home.js" defer></script>
+<script src="assets/knot.js" defer></script>
+</head>
+<body id="top">
+<svg class="defs" aria-hidden="true"><symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol><symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19M4 13l8 8 8-8"/></symbol></svg>
+<header class="wrap">
+  <a class="brand" href="#top"><img src="assets/mark.svg" width="36" height="33" alt="">FEND</a>
+  <nav id="nav" aria-label="Меню"><a href="#work">Проекты</a><a href="#service">Услуги</a><a href="#about">Обо мне</a><a href="#contact">Контакты</a></nav>
+  <button class="btn black" data-brief>Обсудить проект <svg><use href="#arrow"/></svg></button>
+  <button class="menu" aria-label="Меню" aria-expanded="false" aria-controls="nav"></button>
+</header>
+<main>
+<section class="hero wrap">
+  <div class="intro">
+    <div class="status"><i></i>Открыт для проектов</div>
+    <h1>Веб-дизайн<br><span>и разработка</span></h1>
+    <p>Создаю сайты для бизнеса — от первого эскиза до&nbsp;запуска. Продумываю дизайн, пишу код и&nbsp;адаптирую под любые устройства.</p>
+    <div class="actions">
+      <a class="btn primary" href="#work">Смотреть проекты <svg><use href="#down"/></svg></a>
+      <a class="btn light" href="https://t.me/+79288996238" target="_blank" rel="noopener"><svg class="tg" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11Q12 6.5 21 3q2-.7 1.5 2l-3.1 15q-.3 1.8-2.1.7L10 15q-.8-.6.1-1.4l7.2-6.7q.5-.7-.5-.1l-9.5 6q-.6.5-1.8.1L2 12q-1-.4 0-1Z"/></svg>Telegram</a>
+    </div>
+  </div>
+  <div class="model">
+    <canvas aria-hidden="true"></canvas>
+    <button class="rotate" aria-label="Повернуть фигуру" title="Повернуть фигуру"><svg viewBox="0 0 24 24"><path d="M6 7C-2 10 2 17 12 17s14-7 6-10m-9 7 3 3-3 3M12 4v7"/></svg></button>
+  </div>
+</section>
+<section class="wrap section" id="work">
+  <div class="row"><h2>Избранные проекты<sup>04</sup></h2>
+  <div class="layouts"><button aria-label="Плитка" aria-pressed="true" data-view="grid"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg></button><button aria-label="Список" data-view="list" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button></div></div>
+  <div class="projects"></div>
+</section>
+<section class="wrap section" id="service">
+  <h2>Услуги</h2>
+  <div class="services">
+    <details open><summary>Дизайн интерфейса</summary><p>Разбираю задачу и планирую путь посетителя. Согласуем структуру, соберём прототип, затем я подготовлю макеты для телефона и компьютера.</p></details>
+    <details><summary>Разработка сайта</summary><p>Верстаю страницы, настраиваю меню, формы и анимации. Перед запуском проверяю, как сайт работает на разных экранах, и помогаю с размещением на домене.</p></details>
+    <details><summary>Интернет-магазин</summary><p>Проектирую каталог, подбор по параметрам, карточки товаров и корзину. Обсудим, куда должны приходить заказы и как покупатель выберет доставку и оплату.</p></details>
+    <details><summary>Обновление сайта</summary><p>Проверю текущий сайт, найду неудобные места и предложу план правок. Исправлю вёрстку, ускорю загрузку изображений и обновлю дизайн.</p></details>
+  </div>
+</section>
+<section class="wrap section" id="about">
+  <h2>Обо мне</h2>
+  <div><h3>Я — FEND, независимый веб-дизайнер и&nbsp;разработчик.</h3>
+  <p>Веду проект сам, от обсуждения задачи до публикации. Показываю промежуточные версии в браузере, чтобы вы могли оценить сайт на своём телефоне ещё до запуска.</p>
+  <p>В портфолио собраны демонстрационные проекты. В каждом можно пройти путь покупателя без оплаты и отправки данных.</p></div>
+</section>
+</main>
+<footer id="contact"><div class="wrap">
+  <h2>Обсудим проект<span>?</span></h2>
+  <p>Напишите, чем вы занимаетесь, какой сайт нужен и когда планируете запуск.</p>
+  <div class="actions">
+    <button class="btn primary" data-brief>Обсудить проект <svg><use href="#arrow"/></svg></button>
+    <a class="btn light" href="https://t.me/+79288996238" target="_blank" rel="noopener">Telegram <svg><use href="#arrow"/></svg></a>
+    <a class="btn light" href="https://wa.me/79288996238" target="_blank" rel="noopener">WhatsApp <svg><use href="#arrow"/></svg></a>
+  </div>
+  <div class="direct">
+    <a href="tel:+79288996238">+7 928 899-62-38</a>
+    <a href="mailto:pomayou49@gmail.com">pomayou49@gmail.com</a>
+  </div>
+  <div class="row"><strong>© FEND</strong><a href="#top">Наверх ↑</a></div>
+</div></footer>
+<dialog aria-labelledby="brief-title">
+  <form id="brief">
+    <button type="button" class="close" aria-label="Закрыть">×</button>
+    <h3 id="brief-title">Обсудить проект</h3>
+    <label>Что нужно сделать?
+      <select name="service">
+        <option>Сайт под ключ</option><option>Интернет-магазин</option><option>Дизайн интерфейса</option><option>Обновление сайта</option><option>Другое</option>
+      </select>
+    </label>
+    <label>О проекте<textarea name="task" rows="4" maxlength="700" placeholder="Например, нужен каталог мебели с расчётом стоимости к сентябрю" required></textarea></label>
+    <label>Куда написать?
+      <select name="channel"><option>WhatsApp</option><option>Telegram</option><option>Электронная почта</option></select>
+    </label>
+    <p>Откроется черновик. Проверьте текст и отправьте его в выбранном приложении.</p>
+    <button class="btn primary">Перейти к сообщению <svg><use href="#arrow"/></svg></button>
+  </form>
+</dialog>
+</body></html>
