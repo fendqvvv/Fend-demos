@@ -2,7 +2,7 @@
 import { cpSync, mkdirSync } from 'node:fs'
 
 const pages = [
-  'index.html',
+  'index.html', 'auto.html', 'time.html', 'trip.html', 'form.html',
   'concepts/city-door-b95e31.html',
   'concepts/folio-78d8bf.html',
   ...Array.from({ length: 22 }, (_, i) => String(i + 1).padStart(2, '0') + '.html')

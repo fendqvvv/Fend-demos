@@ -32,13 +32,13 @@
     </div>
   </div>
   <div class="model">
-    <canvas aria-hidden="true"></canvas>
+    <canvas tabindex="0" role="img" aria-label="Трёхмерная фигура. Вращайте перетаскиванием или стрелками."></canvas>
     <button class="rotate" aria-label="Повернуть фигуру" title="Повернуть фигуру"><svg viewBox="0 0 24 24"><path d="M6 7C-2 10 2 17 12 17s14-7 6-10m-9 7 3 3-3 3M12 4v7"/></svg></button>
   </div>
 </section>
 <section class="wrap section" id="work">
-  <div class="row"><h2>Избранные проекты<sup>04</sup></h2>
-  <div class="layouts"><button aria-label="Плитка" aria-pressed="true" data-view="grid"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg></button><button aria-label="Список" data-view="list" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button></div></div>
+  <div class="row"><h2>Избранные проекты<sup>08</sup></h2>
+  <div class="layouts"><button aria-label="Крупные превью" aria-pressed="true" data-view="grid"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg></button><button aria-label="Список" data-view="list" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button></div></div>
   <div class="projects"></div>
 </section>
 <section class="wrap section" id="service">
@@ -71,6 +71,15 @@
   </div>
   <div class="row"><strong>© FEND</strong><a href="#top">Наверх ↑</a></div>
 </div></footer>
+<dialog id="showcase" aria-label="Галерея проекта">
+  <div class="large-shot"></div>
+  <div class="viewer-actions">
+    <strong></strong>
+    <button data-move="-1" aria-label="Предыдущий кадр">←</button>
+    <button data-move="1" aria-label="Следующий кадр">→</button>
+    <button data-dismiss aria-label="Закрыть галерею">×</button>
+  </div>
+</dialog>
 <dialog aria-labelledby="brief-title">
   <form id="brief">
     <button type="button" class="close" aria-label="Закрыть">×</button>
